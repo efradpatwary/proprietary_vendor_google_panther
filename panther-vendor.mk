@@ -732,7 +732,6 @@ PRODUCT_PACKAGES += \
     com.google.edgetpu_app_service-V3-ndk \
     com.google.edgetpu_vendor_service-V2-ndk \
     libhbmsvmanager_jni \
-    NowPlayingPrebuilt \
     VZWAPNLib \
     AppDirectedSMSService \
     CarrierSettings \
